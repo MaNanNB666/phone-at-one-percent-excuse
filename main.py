@@ -1,5 +1,6 @@
-LINE = 'I am at 1% because your flashlight, maps, and 47 open tabs held a rave while you slept; plug me in or say goodbye.'
+LINE = "I'm at 1%: you made me flashlight, map, DJ, therapist and 47 open tabs at once—plug me in or start memorizing your own passwords."
 
+assert 1 <= len(LINE) <= 140, len(LINE)
 print(LINE)
 try:
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
